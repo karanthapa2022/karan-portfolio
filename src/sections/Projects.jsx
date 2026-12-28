@@ -93,16 +93,11 @@ function Projects() {
 
               {/* Project information */}
               <div className="p-7 sm:p-9">
-                <div className="flex items-start justify-between gap-4">
-                  <h3 className="text-2xl font-bold text-white">
-                    {project.name}
-                  </h3>
-
-                  <ArrowUpRight
-                    size={24}
-                    className="text-gray-400 transition-all duration-300 group-hover:-translate-y-1 group-hover:translate-x-1 group-hover:text-green-400"
-                  />
-                </div>
+                <div>
+  <h3 className="text-2xl font-bold text-white">
+    {project.name}
+  </h3>
+</div>
 
                 <p className="mt-5 text-sm leading-7 text-gray-400">
                   {project.description}
@@ -126,7 +121,7 @@ function Projects() {
       <a
         href="https://github.com/karanthapa2022/RoamNePura-New"
         target="_blank"
-        rel="noreferrer"
+        rel="noopener noreferrer"
         className="flex items-center gap-2 text-sm text-gray-400 transition-colors hover:text-green-400"
       >
         <Code2 size={17} />
@@ -137,7 +132,7 @@ function Projects() {
       <a
         href="https://github.com/karanthapa2022/RoamNePura-backend"
         target="_blank"
-        rel="noreferrer"
+        rel="noopener noreferrer"
         className="flex items-center gap-2 text-sm text-gray-400 transition-colors hover:text-green-400"
       >
         <Code2 size={17} />

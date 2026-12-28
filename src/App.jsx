@@ -11,16 +11,20 @@ import Footer from './components/Footer'
 function App() {
   return (
     <MotionConfig reducedMotion="user">
-      <main className="min-h-screen bg-[#0a0a0a] text-white">
+      <div className="min-h-screen bg-[#0a0a0a] text-white">
         <Navbar />
-        <Hero />
-        <About />
-        <Skills />
-        <Experience />
-        <Projects />
-        <Contact />
+
+        <main>
+          <Hero />
+          <About />
+          <Skills />
+          <Experience />
+          <Projects />
+          <Contact />
+        </main>
+
         <Footer />
-      </main>
+      </div>
     </MotionConfig>
   )
 }

@@ -60,9 +60,12 @@ function Contact() {
               Send me an email and let's discuss your ideas.
             </p>
 
-            <p className="mt-6 text-lg font-medium text-green-400">
-              karanthapa2022@gmail.com
-            </p>
+            <a
+  href="mailto:karanthapa2022@gmail.com"
+  className="mt-6 inline-block text-lg font-medium text-green-400 transition-colors hover:text-green-300"
+>
+  karanthapa2022@gmail.com
+</a>
           </div>
 
           <a
@@ -86,7 +89,7 @@ function Contact() {
           <a
             href="https://github.com/karanthapa2022"
             target="_blank"
-            rel="noreferrer"
+            rel="noopener noreferrer"
             className="flex items-center gap-2 text-sm text-gray-400 transition-colors hover:text-green-400"
           >
             <Code2 size={19} />
@@ -96,7 +99,7 @@ function Contact() {
           <a
             href="https://www.linkedin.com/in/karanthapa2002/"
             target="_blank"
-            rel="noreferrer"
+            rel="noopener noreferrer"
             className="flex items-center gap-2 text-sm text-gray-400 transition-colors hover:text-green-400"
           >
             <BriefcaseBusiness size={19} />

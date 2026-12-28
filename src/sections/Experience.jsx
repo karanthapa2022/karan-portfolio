@@ -58,7 +58,7 @@ function Experience() {
               </h3>
 
               <p className="mt-2 text-lg font-medium text-green-400">
-                Volcosoft Pvt. Ltd.
+                VolcusSoft Pvt. Ltd.
               </p>
 
               <div className="mt-4 flex items-center gap-2 text-sm text-gray-400">

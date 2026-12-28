@@ -22,17 +22,17 @@ function Footer() {
         </a>
 
         {/* Footer navigation */}
-        <div className="flex flex-wrap justify-center gap-6">
-          {footerLinks.map((link) => (
-            <a
-              key={link.name}
-              href={link.href}
-              className="text-sm text-gray-400 transition-colors hover:text-green-400"
-            >
-              {link.name}
-            </a>
-          ))}
-        </div>
+<nav aria-label="Footer navigation" className="flex flex-wrap justify-center gap-6">
+  {footerLinks.map((link) => (
+    <a
+      key={link.name}
+      href={link.href}
+      className="text-sm text-gray-400 transition-colors hover:text-green-400"
+    >
+      {link.name}
+    </a>
+  ))}
+</nav>
 
         {/* Copyright */}
         <p className="text-center text-sm text-gray-400">

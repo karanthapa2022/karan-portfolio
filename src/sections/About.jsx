@@ -54,7 +54,7 @@ function About() {
           >
             <h3 className="text-2xl font-semibold leading-relaxed text-white sm:text-3xl">
               Passionate about building
-              <span className="text-green-400"> digital experiences</span>
+              <span className="text-green-400"> digital experiences</span>{' '}
               that make a difference.
             </h3>
 

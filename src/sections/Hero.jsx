@@ -18,7 +18,7 @@ function Hero() {
           transition={{ duration: 0.8 }}
         >
           <div className="mb-8 inline-flex items-center gap-3 rounded-full border border-green-400/20 bg-green-400/5 px-4 py-2">
-            <span className="h-2 w-2 animate-pulse rounded-full bg-green-400" />
+            <span className="h-2 w-2 motion-safe:animate-pulse rounded-full bg-green-400" />
             <span className="text-sm text-green-300">
               Available for opportunities
             </span>
@@ -59,7 +59,7 @@ function Hero() {
   </a>
 
   <a
-    href="/Karan-Thapa-CV.pdf"
+    href="/karan-thapa-cv.pdf"
     download="Karan-Thapa-CV.pdf"
     className="flex items-center gap-2 rounded-full border border-green-400/30 px-7 py-3.5 font-medium text-green-400 transition-all duration-300 hover:-translate-y-1 hover:bg-green-400/10"
   >
@@ -76,7 +76,7 @@ function Hero() {
             <a
               href="https://github.com/karanthapa2022"
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
               className="text-gray-400 transition-colors hover:text-green-400"
               aria-label="GitHub"
             >
@@ -86,7 +86,7 @@ function Hero() {
             <a
               href="https://www.linkedin.com/in/karanthapa2002/"
               target="_blank"
-              rel="noreferrer"
+              rel="noopener noreferrer"
               className="text-gray-400 transition-colors hover:text-green-400"
               aria-label="LinkedIn"
             >
